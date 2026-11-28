@@ -4,8 +4,6 @@ Data Science student at **FAST-NUCES Islamabad** (BS, 2023–2027). I build mach
 
 **Interests:** LLM agents and multi-agent systems · graph neural networks · NLP · computer vision · reproducible ML evaluation
 
-🎓 Applying for **MS programmes (Fall 2027)** and open to **ML / data science roles**.
-
 ---
 
 ### 🔭 Featured projects
